@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (raw data should not be committed — only sample/)
+data/raw/
+data/processed/
+
+# Environment
+.env
+.env.local
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Reports (generated figures committed selectively)
+reports/figures/*.png
+reports/figures/*.pdf
+
+# Models (large — use Git LFS or DVC if needed)
+models/
+*.pkl
+*.joblib
+*.pt
+*.bin
